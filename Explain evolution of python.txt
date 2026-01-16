@@ -1,0 +1,17 @@
+Explain evolution of python 
+explain various feature of python
+python vs java
+explain the step involved in setting up python environment
+list various rules used to define a variable
+with the help of example explain different types of operators in python
+_______________________________________________________________________
+1)WAP for checking voting eligible user input
+2)WAP to display "Attendance id mandatory for" if the entered no if 
+________________________________________________________________________
+wap to crate a list of 20 elements out of which 5 element are string ,5 floting point no., remaining are intger
+display the list element by element
+2 access  5th element replace
+access elements from 7to 10
+add 5 integer at the end of list(originally)
+access 7th element and delete it
+delete the entire list

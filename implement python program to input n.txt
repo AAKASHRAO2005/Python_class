@@ -1,0 +1,5 @@
+implement python program to input no. from the user(1,2,3,4,5,6,7)
+if 1:Sunday
+if 2:Monday 
+if 3:
+if the user enters any other number then Display("invalid number")

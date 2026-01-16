@@ -1,0 +1,2 @@
+Task:
+WAP menu driven python program to implement all blite in function of a list

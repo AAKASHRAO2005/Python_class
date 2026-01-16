@@ -1,0 +1,9 @@
+Following  Are the Data Structure (Data Type) in Python
+1)List[]: In python list allows multiple elements in a single veriable
+list are similar  to Array(Dynamic Arrays) that can store different type of Data.
+a)List are first ordered  that is they Maintain  the order of the element
+b)It is mutable and can be changed.
+c)it can canten duplicate  values.
+d)ex:create a five element list out of which Two are string.
+l1=[20,"Hello",10.5,"aa",50]
+NANDINI 85 
